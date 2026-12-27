@@ -1,8 +1,8 @@
 %------------------------
 % Resume in Latex: Software Engineering version
 % Author : Qussai Abu Shehadeh
-% Version: 2.0
-% Last Modified: 2026-12-16
+% Version: 2.1
+% Last Modified: 2026-12-27
 % Based off of: https://github.com/sb2nov/resume
 % License : MIT
 %------------------------
@@ -42,6 +42,14 @@
             \resumeItem{Deployed on an Ubuntu cloud server with systemd, Cloudflare Workers and Tunnel, and automated backups}
           \resumeItemListEnd
       \resumeProjectHeading
+          {\textbf{16chan} $|$ \emph{Go, PostgreSQL, React, TypeScript, Python, FastAPI, Docker}}{\href{https://github.com/8ussai/16chan}{\underline{Repo}}}
+          \resumeItemListStart
+            \resumeItem{Built an anonymous Arabic discussion board where AI models check every post and picture before it is published}
+            \resumeItem{Wrote a REST API in Go with PostgreSQL, per-IP rate limiting and automatic cleanup of expired pictures}
+            \resumeItem{Served two moderation models I trained, one for text and one for images, through a separate FastAPI service}
+            \resumeItem{Tested the backend, frontend and AI service with automated suites, run on every push by GitHub Actions}
+          \resumeItemListEnd
+      \resumeProjectHeading
           {\textbf{Quenu} $|$ \emph{JavaScript, React, Vite, Node.js, Express, MongoDB}}{\href{https://github.com/8ussai/quenu}{\underline{Repo}}}
           \resumeItemListStart
             \resumeItem{Built a bilingual (Arabic/English, RTL/LTR) QR-code digital menu platform for small restaurants and shops}
@@ -54,11 +62,11 @@
 \section{Technical Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-     \textbf{Languages}{: C++, Python, JavaScript, TypeScript, SQL} \\
+     \textbf{Languages}{: C++, Python, Go, JavaScript, TypeScript, SQL} \\
      \textbf{Frontend}{: React, Tailwind CSS, Vite, HTML, CSS} \\
      \textbf{Backend}{: Node.js, Express, FastAPI, REST APIs, SQLAlchemy} \\
-     \textbf{Databases}{: MongoDB, SQLite, ChromaDB} \\
-     \textbf{DevOps \& Tools}{: Linux, systemd, Cloudflare, Git, GitHub} \\
+     \textbf{Databases}{: PostgreSQL, MongoDB, SQLite, ChromaDB} \\
+     \textbf{DevOps \& Tools}{: Docker, GitHub Actions, Linux, systemd, Cloudflare, Git, GitHub} \\
      \textbf{AI Integration}{: LangChain, LLM APIs, Speech-to-Text (STT), Text-to-Speech (TTS)}
     }}
  \end{itemize}

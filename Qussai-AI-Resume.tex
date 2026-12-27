@@ -1,8 +1,8 @@
 %------------------------
 % Resume in Latex: AI Engineering version
 % Author : Qussai Abu Shehadeh
-% Version: 2.0
-% Last Modified: 2026-12-16
+% Version: 2.1
+% Last Modified: 2026-12-27
 % Based off of: https://github.com/sb2nov/resume
 % License : MIT
 %------------------------
@@ -17,7 +17,7 @@
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
       AI Engineer with hands-on experience taking models from data collection to production.
-      Built a multi-model voice AI agent at Orange, launched Ilna, a live AI-powered study platform with 25 users, and trained real-time computer vision models.
+      Built a multi-model voice AI agent at Orange, launched Ilna, a live AI-powered study platform with 25 users, and trained Arabic text and image moderation models.
       Codeforces Expert and ICPC Jordan Top 30 finisher.
     }}
  \end{itemize}
@@ -43,12 +43,12 @@
             \resumeItem{Deployed on an Ubuntu cloud server with systemd, Cloudflare Workers and Tunnel, and automated backups}
           \resumeItemListEnd
       \resumeProjectHeading
-          {\textbf{PoseFitAI} $|$ \emph{Python, TensorFlow, PyTorch, OpenCV, MediaPipe, YOLO}}{\href{https://github.com/8ussai/Pose-Fit-AI-2}{\underline{Repo}}}
+          {\textbf{16chan} $|$ \emph{Python, PyTorch, Hugging Face Transformers, MARBERTv2, Ollama, FastAPI, Go}}{\href{https://github.com/8ussai/16chan}{\underline{Repo}}}
           \resumeItemListStart
-            \resumeItem{Built a desktop AI personal trainer that evaluates exercise form in real time from a webcam feed}
-            \resumeItem{Designed an end-to-end computer vision pipeline combining detection, pose estimation and movement classification}
-            \resumeItem{Owned the full ML lifecycle: collected and labeled workout videos, trained, evaluated and deployed the models}
-            \resumeItem{Supports squats, shoulder press and push-ups, automatically counting correct reps and flagging common mistakes}
+            \resumeItem{Built an anonymous Arabic discussion board where two models I trained check every post before it is published}
+            \resumeItem{Fine-tuned MARBERTv2 on Arabic tweets for multi-label text moderation, reaching 0.82 F1 on insults}
+            \resumeItem{Labeled 23,690 tweets with a local Qwen3 LLM, refining the prompt over 6 rounds and reviewing uncertain labels}
+            \resumeItem{Trained a CNN from scratch on 22,241 images, catching 91.4\% of explicit ones and blocking 2\% of normal photos}
           \resumeItemListEnd
     \resumeSubHeadingListEnd
 
@@ -56,8 +56,8 @@
 \section{Technical Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-     \textbf{Languages}{: Python, C++, SQL, TypeScript} \\
-     \textbf{Machine Learning}{: PyTorch, TensorFlow, Scikit-Learn, Pandas, NumPy} \\
+     \textbf{Languages}{: Python, C++, Go, SQL, TypeScript} \\
+     \textbf{Machine Learning}{: PyTorch, TensorFlow, Hugging Face Transformers, Scikit-Learn, Pandas, NumPy} \\
      \textbf{LLMs \& Agents}{: LangChain, Ollama, AI Agents, NLP, Prompt Engineering, Semantic Search} \\
      \textbf{Speech \& Vision}{: Speech-to-Text (STT), Text-to-Speech (TTS), Whisper, OpenCV, MediaPipe, YOLO} \\
      \textbf{Data \& Deployment}{: FastAPI, ChromaDB, Vector Databases, SQL Databases, Linux, Git, Cloudflare}
